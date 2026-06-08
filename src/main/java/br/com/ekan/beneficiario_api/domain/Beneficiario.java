@@ -1,0 +1,41 @@
+package br.com.ekan.beneficiario_api.domain;
+
+import br.com.ekan.beneficiario_api.api.BeneficiarioRequest;
+import jakarta.persistence.*;
+import jakarta.validation.constraints.NotBlank;
+import jakarta.validation.constraints.NotNull;
+import lombok.AccessLevel;
+import lombok.Getter;
+import lombok.NoArgsConstructor;
+
+import java.time.LocalDate;
+import java.time.LocalDateTime;
+import java.util.UUID;
+
+@NoArgsConstructor(access = AccessLevel.PUBLIC)
+@Getter
+@Entity
+public class Beneficiario {
+    @Id
+    @GeneratedValue(strategy = GenerationType.AUTO)
+    @Column(columnDefinition = "uuid", name = "idBeneficiario", updatable = false, unique = true, nullable = false)
+    private UUID id;
+    @NotBlank
+    private String nome;
+    @NotBlank
+    @Column(unique = true)
+    private String telefone;
+    @NotNull
+    private LocalDate dataNacimento;
+    private LocalDateTime dataInclusao;
+    private LocalDateTime dataAtualizacao;
+    @NotNull
+    private Boolean aceitaTermos;
+
+    public Beneficiario(BeneficiarioRequest beneficiarioRequest) {
+        this.aceitaTermos = beneficiarioRequest.getAceitaTermos();
+        this.dataNacimento = beneficiarioRequest.getDataNacimento();
+        this.nome = beneficiarioRequest.getNome();
+        this.telefone = beneficiarioRequest.getTelefone();
+    }
+}
