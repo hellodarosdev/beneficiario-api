@@ -13,7 +13,6 @@ public class BeneficiarioRequest {
     @NotBlank
     private String telefone;
     @NotNull
-    private LocalDate dataNacimento;
-    @NotNull
+    private LocalDate dataNascimento;
     private Boolean aceitaTermos;
 }

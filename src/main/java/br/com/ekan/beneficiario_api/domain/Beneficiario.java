@@ -1,5 +1,6 @@
 package br.com.ekan.beneficiario_api.domain;
 
+import br.com.ekan.beneficiario_api.api.BeneficiarioAlteracaoRequest;
 import br.com.ekan.beneficiario_api.api.BeneficiarioRequest;
 import jakarta.persistence.*;
 import jakarta.validation.constraints.NotBlank;
@@ -10,6 +11,7 @@ import lombok.NoArgsConstructor;
 
 import java.time.LocalDate;
 import java.time.LocalDateTime;
+import java.util.Objects;
 import java.util.UUID;
 
 @NoArgsConstructor(access = AccessLevel.PUBLIC)
@@ -26,7 +28,7 @@ public class Beneficiario {
     @Column(unique = true)
     private String telefone;
     @NotNull
-    private LocalDate dataNacimento;
+    private LocalDate dataNascimento;
     private LocalDateTime dataInclusao;
     private LocalDateTime dataAtualizacao;
     @NotNull
@@ -34,8 +36,25 @@ public class Beneficiario {
 
     public Beneficiario(BeneficiarioRequest beneficiarioRequest) {
         this.aceitaTermos = beneficiarioRequest.getAceitaTermos();
-        this.dataNacimento = beneficiarioRequest.getDataNacimento();
+        this.dataNascimento = beneficiarioRequest.getDataNascimento();
         this.nome = beneficiarioRequest.getNome();
         this.telefone = beneficiarioRequest.getTelefone();
+        this.dataInclusao = LocalDateTime.now();
+    }
+
+
+    public void altera(BeneficiarioAlteracaoRequest beneficiarioAlteracaoRequest) {
+        this.aceitaTermos = beneficiarioAlteracaoRequest.getAceitaTermos();
+        this.dataNascimento = beneficiarioAlteracaoRequest.getDataNascimento();
+        this.nome = beneficiarioAlteracaoRequest.getNome();
+        this.telefone = beneficiarioAlteracaoRequest.getTelefone();
+        this.dataAtualizacao = LocalDateTime.now();
+    }
+
+    public boolean possuiMesmosDados(BeneficiarioAlteracaoRequest request) {
+        return Objects.equals(this.nome, request.getNome())
+                && Objects.equals(this.telefone, request.getTelefone())
+                && Objects.equals(this.dataNascimento, request.getDataNascimento())
+                && Objects.equals(this.aceitaTermos, request.getAceitaTermos());
     }
 }
