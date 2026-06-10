@@ -1,9 +1,9 @@
-package br.com.ekan.beneficiario_api.service;
+package br.com.ekan.beneficiario_api.beneficiario.service;
 
-import br.com.ekan.beneficiario_api.api.*;
-import br.com.ekan.beneficiario_api.domain.Beneficiario;
+import br.com.ekan.beneficiario_api.beneficiario.api.*;
+import br.com.ekan.beneficiario_api.beneficiario.domain.Beneficiario;
 import br.com.ekan.beneficiario_api.handler.APIException;
-import br.com.ekan.beneficiario_api.repository.BeneficiarioRepository;
+import br.com.ekan.beneficiario_api.beneficiario.repository.BeneficiarioRepository;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.log4j.Log4j2;
 import org.springframework.http.HttpStatus;

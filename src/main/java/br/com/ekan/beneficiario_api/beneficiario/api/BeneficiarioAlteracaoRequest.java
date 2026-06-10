@@ -1,4 +1,4 @@
-package br.com.ekan.beneficiario_api.api;
+package br.com.ekan.beneficiario_api.beneficiario.api;
 
 import lombok.Getter;
 import lombok.Setter;

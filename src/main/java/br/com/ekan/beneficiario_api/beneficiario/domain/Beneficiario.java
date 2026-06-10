@@ -1,7 +1,7 @@
-package br.com.ekan.beneficiario_api.domain;
+package br.com.ekan.beneficiario_api.beneficiario.domain;
 
-import br.com.ekan.beneficiario_api.api.BeneficiarioAlteracaoRequest;
-import br.com.ekan.beneficiario_api.api.BeneficiarioRequest;
+import br.com.ekan.beneficiario_api.beneficiario.api.BeneficiarioAlteracaoRequest;
+import br.com.ekan.beneficiario_api.beneficiario.api.BeneficiarioRequest;
 import jakarta.persistence.*;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotNull;

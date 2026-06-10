@@ -1,6 +1,6 @@
-package br.com.ekan.beneficiario_api.api;
+package br.com.ekan.beneficiario_api.beneficiario.api;
 
-import br.com.ekan.beneficiario_api.domain.Beneficiario;
+import br.com.ekan.beneficiario_api.beneficiario.domain.Beneficiario;
 import lombok.Value;
 
 import java.time.LocalDate;

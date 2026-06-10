@@ -1,6 +1,6 @@
-package br.com.ekan.beneficiario_api.repository;
+package br.com.ekan.beneficiario_api.beneficiario.repository;
 
-import br.com.ekan.beneficiario_api.domain.Beneficiario;
+import br.com.ekan.beneficiario_api.beneficiario.domain.Beneficiario;
 
 import java.util.UUID;
 import java.util.List;

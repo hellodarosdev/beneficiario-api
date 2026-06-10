@@ -1,4 +1,4 @@
-package br.com.ekan.beneficiario_api.api;
+package br.com.ekan.beneficiario_api.beneficiario.api;
 
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotNull;

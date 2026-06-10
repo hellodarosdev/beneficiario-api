@@ -1,6 +1,6 @@
-package br.com.ekan.beneficiario_api.service;
+package br.com.ekan.beneficiario_api.beneficiario.service;
 
-import br.com.ekan.beneficiario_api.api.*;
+import br.com.ekan.beneficiario_api.beneficiario.api.*;
 import jakarta.validation.Valid;
 
 import java.util.List;

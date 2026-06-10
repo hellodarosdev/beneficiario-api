@@ -1,6 +1,6 @@
-package br.com.ekan.beneficiario_api.api;
+package br.com.ekan.beneficiario_api.beneficiario.api;
 
-import br.com.ekan.beneficiario_api.service.BeneficiarioService;
+import br.com.ekan.beneficiario_api.beneficiario.service.BeneficiarioService;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.log4j.Log4j2;
