@@ -1,4 +1,4 @@
-package br.com.ekan.beneficiario_api.api;
+package br.com.ekan.beneficiario_api.beneficiario.api;
 
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotNull;
@@ -13,7 +13,6 @@ public class BeneficiarioRequest {
     @NotBlank
     private String telefone;
     @NotNull
-    private LocalDate dataNacimento;
-    @NotNull
+    private LocalDate dataNascimento;
     private Boolean aceitaTermos;
 }
